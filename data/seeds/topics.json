@@ -1,0 +1,81 @@
+{
+  "taxonomy": {
+    "math": {
+      "description": "Mathematical concepts and problem-solving",
+      "subtopics": [
+        "algebra",
+        "calculus",
+        "linear algebra",
+        "probability",
+        "statistics",
+        "number theory",
+        "geometry",
+        "combinatorics",
+        "optimization",
+        "differential equations"
+      ]
+    },
+    "science": {
+      "description": "Natural sciences and scientific reasoning",
+      "subtopics": [
+        "physics",
+        "chemistry",
+        "biology",
+        "astronomy",
+        "earth science",
+        "ecology",
+        "genetics",
+        "thermodynamics",
+        "quantum mechanics",
+        "organic chemistry"
+      ]
+    },
+    "coding": {
+      "description": "Programming and software engineering",
+      "subtopics": [
+        "algorithms",
+        "data structures",
+        "python",
+        "javascript",
+        "system design",
+        "databases",
+        "web development",
+        "machine learning",
+        "testing",
+        "concurrency"
+      ]
+    },
+    "writing": {
+      "description": "Written communication and composition",
+      "subtopics": [
+        "essay writing",
+        "creative writing",
+        "technical writing",
+        "persuasive writing",
+        "summarization",
+        "editing",
+        "research writing",
+        "business communication",
+        "storytelling",
+        "poetry"
+      ]
+    },
+    "reasoning": {
+      "description": "Logical and critical thinking",
+      "subtopics": [
+        "logical deduction",
+        "analogical reasoning",
+        "causal reasoning",
+        "ethical reasoning",
+        "decision making",
+        "problem decomposition",
+        "counterfactual thinking",
+        "spatial reasoning",
+        "temporal reasoning",
+        "abstract reasoning"
+      ]
+    }
+  },
+  "difficulty_levels": ["beginner", "intermediate", "advanced", "expert"],
+  "instruction_types": ["explain", "compare", "code", "analyze", "create", "evaluate"]
+}

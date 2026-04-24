@@ -1,0 +1,75 @@
+# Synthetic Data Factory — Generation Configuration
+
+generation:
+  num_seeds: 1000
+  topics_file: data/seeds/topics.json
+  difficulty_levels:
+    - beginner
+    - intermediate
+    - advanced
+    - expert
+  instruction_types:
+    - explain
+    - compare
+    - code
+    - analyze
+    - create
+    - evaluate
+  response_styles:
+    - concise
+    - detailed
+    - step_by_step
+
+evolution:
+  num_rounds: 3
+  strategies:
+    - add_constraints
+    - increase_complexity
+    - deepen_reasoning
+    - broaden_scope
+
+quality:
+  min_instruction_length: 20
+  max_instruction_length: 1000
+  min_response_length: 50
+  max_response_length: 5000
+  min_quality_score: 0.6
+  coherence_weight: 0.4
+  complexity_weight: 0.3
+  format_weight: 0.3
+
+dedup:
+  num_perm: 128
+  jaccard_threshold: 0.5
+  num_bands: 16
+  band_size: 8
+
+contamination:
+  ngram_size: 8
+  max_overlap_ratio: 0.4
+  reference_benchmarks:
+    - mmlu
+    - humaneval
+    - gsm8k
+    - hellaswag
+
+curation:
+  diversity_sample_size: 500
+  num_clusters: 20
+  target_distribution:
+    math: 0.20
+    science: 0.20
+    coding: 0.25
+    writing: 0.15
+    reasoning: 0.20
+
+export:
+  formats:
+    - jsonl
+    - parquet
+  output_dir: outputs
+  metadata_columns:
+    - category
+    - difficulty
+    - quality_score
+    - instruction_type
